@@ -28,6 +28,7 @@
     "react-native/index.js",
     "index.js",
     "README.md",
+    "README_en.md",
     "CHANGELOG.md",
     "LICENSE"
   ],
